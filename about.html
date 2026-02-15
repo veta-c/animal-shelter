@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Приют для животных «Добрый Дом» в Астрахани. Узнайте о нашей миссии, достижениях и как помочь бездомным животным.">
+    <meta name="keywords" content="приют для животных, Астрахань, помощь приюту, благотворительность, добрые дела">
+    <title>О приюте - Приют "Добрый Дом"</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Приют "Добрый Дом"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pets.html">Наши питомцы</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">О приюте</a></li>
+                    <li class="nav-item"><a class="nav-link" href="application.html">Подать заявку</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-5 fw-bold mb-4">О нашем приюте</h1>
+                    <p class="lead">Мы - команда волонтеров, которая спасает жизни бездомных животных с 2021 года</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Наша миссия</h2>
+                    <p class="mb-4">Мы верим, что каждое животное заслуживает любящий дом и заботу. Наш приют был создан с целью помощи бездомным кошкам и собакам, оказавшимся в трудной жизненной ситуации.</p>
+                    
+                    <h4 class="fw-bold mb-3">Что мы делаем:</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">• Спасаем животных с улиц</li>
+                        <li class="mb-2">• Оказываем ветеринарную помощь</li>
+                        <li class="mb-2">• Социализируем и готовим к усыновлению</li>
+                        <li class="mb-2">• Ищем ответственных хозяев</li>
+                        <li class="mb-2">• Проводим стерилизацию</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/heroes/team.jpg" alt="Наш приют с сотрудниками" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="text-center mb-5">Наши достижения</h2>
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <div class="stat-number">150+</div>
+                    <p>Животных спасено</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">89</div>
+                    <p>Нашли дом</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">25</div>
+                    <p>Волонтеров</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">3</div>
+                    <p>Года работы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="fw-bold mb-4">Как вы можете помочь</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Финансовая помощь -->
+                <div class="col-md-4">
+                    <div class="card animal-card text-center h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">💰 Финансовая помощь</h5>
+                            <p class="card-text flex-grow-1">Любая сумма помогает оплачивать корм, лечение и содержание животных</p>
+                            <button class="btn btn-primary mt-3" onclick="showPaymentDetails()">Помочь деньгами</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Волонтерство -->
+                <div class="col-md-4">
+                    <div class="card animal-card text-center h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">🧑‍🤝‍🧑 Волонтерство</h5>
+                            <p class="card-text flex-grow-1">Помогите с выгулом, уборкой или просто пообщайтесь с животными</p>
+                            <button class="btn btn-outline-primary mt-3" onclick="showVolunteerForm()">Стать волонтером</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Фостеринг -->
+                <div class="col-md-4">
+                    <div class="card animal-card text-center h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">🏠 Фостеринг</h5>
+                            <p class="card-text flex-grow-1">Возьмите животное на передержку до нахождения постоянного дома</p>
+                            <a href="application.html" class="btn btn-outline-primary mt-3">Взять на передержку</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Приют "Добрый Дом"</h5>
+                    <p>Мы помогаем бездомным животным найти любящие семьи с 2021 года.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Контакты</h5>
+                    <p>+7 (999) 123-45-67<br>
+                       info@shelter.ru<br>
+                       г. Астрахань, ул. Добрая, 15</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Мы в соцсетях</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-2">VK</a>
+                        <a href="#" class="text-white me-2">Telegram</a>
+                        <a href="#" class="text-white">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showPaymentDetails() {
+            const overlay = document.createElement('div');
+            overlay.style.cssText = 'position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); display:flex; justify-content:center; align-items:center; z-index:9999;';
+            
+            const modal = document.createElement('div');
+            modal.style.cssText = 'background:white; padding:30px; border-radius:15px; max-width:400px; width:90%; text-align:center;';
+            
+            modal.innerHTML = `
+                <h4 class="mb-3">💰 Помочь деньгами</h4>
+                
+                <div style="background:#f5f5f5; padding:20px; border-radius:10px; margin-bottom:20px;">
+                    <p style="font-size:1.2rem; margin-bottom:10px;"><strong>Номер карты</strong></p>
+                    <p style="font-size:1.4rem; letter-spacing:2px; background:white; padding:10px; border-radius:8px;">2202 2022 2022 2022</p>
+                </div>
+                
+                <div style="background:#f5f5f5; padding:20px; border-radius:10px; margin-bottom:20px;">
+                    <p style="font-size:1.2rem; margin-bottom:10px;"><strong>QR-код</strong></p>
+                    <div style="width:150px; height:150px; background:white; margin:0 auto; display:flex; align-items:center; justify-content:center; border:2px dashed #aaa; border-radius:10px;">
+                        📱 QR (заглушка)
+                    </div>
+                </div>
+                
+                <p class="text-muted small">Наведите камеру или введите номер в приложении банка</p>
+                
+                <button class="btn btn-primary w-100" onclick="closeModal(this)">Закрыть</button>
+            `;
+            
+            overlay.appendChild(modal);
+            
+            // Закрытие по клику на фон
+            overlay.onclick = function(e) {
+                if (e.target === overlay) {
+                    document.body.removeChild(overlay);
+                }
+            };
+            
+            document.body.appendChild(overlay);
+        }
+
+        function showVolunteerForm() {
+            const overlay = document.createElement('div');
+            overlay.style.cssText = 'position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); display:flex; justify-content:center; align-items:center; z-index:9999;';
+            
+            const modal = document.createElement('div');
+            modal.style.cssText = 'background:white; padding:30px; border-radius:15px; max-width:400px; width:90%;';
+            
+            modal.innerHTML = `
+                <h4 class="mb-3">🙋 Стать волонтером</h4>
+                <input type="text" class="form-control mb-2" placeholder="Ваше имя" id="volName">
+                <input type="tel" class="form-control mb-2" placeholder="Телефон" id="volPhone">
+                <select class="form-select mb-2" id="volType">
+                    <option>Выгул собак</option>
+                    <option>Уборка вольеров</option>
+                    <option>Помощь в соцсетях</option>
+                    <option>Фотосъемка</option>
+                    <option>Транспортировка</option>
+                </select>
+                <button class="btn btn-primary w-100" onclick="submitVolunteer()">Отправить заявку</button>
+                <button class="btn btn-link w-100 mt-2" onclick="closeModal(this)">Закрыть</button>
+            `;
+            
+            overlay.appendChild(modal);
+            
+            overlay.onclick = function(e) {
+                if (e.target === overlay) {
+                    document.body.removeChild(overlay);
+                }
+            };
+            
+            document.body.appendChild(overlay);
+        }
+
+        // Новая функция для закрытия модальных окон
+        function closeModal(button) {
+            const modal = button.closest('div[style*="fixed"]');
+            if (modal) {
+                document.body.removeChild(modal);
+            }
+        }
+
+        function submitVolunteer() {
+            const name = document.getElementById('volName')?.value;
+            const phone = document.getElementById('volPhone')?.value;
+            
+            if (!name || !phone) {
+                alert('❌ Пожалуйста, заполните имя и телефон');
+                return;
+            }
+            
+            alert('✅ Спасибо, ' + name + '! Мы свяжемся с вами в ближайшее время.');
+            
+            // Закрыть окно
+            const overlay = document.querySelector('div[style*="fixed"]');
+            if (overlay) document.body.removeChild(overlay);
+        }
+    </script>
+</body>
+</html>

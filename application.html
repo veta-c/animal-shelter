@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Заполните заявку на усыновление животного в приюте «Добрый Дом». Кошки и собаки ждут своего хозяина.">
+    <meta name="keywords" content="заявка на усыновление, взять собаку, взять кошку, приют Астрахань, помощь животным">
+    <title>Подать заявку - Приют "Добрый Дом"</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Приют "Добрый Дом"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pets.html">Наши питомцы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">О приюте</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="application.html">Подать заявку</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-5 fw-bold mb-4">Подать заявку на усыновление</h1>
+                    <p class="lead">Помогите животному обрести любящую семью. Заполните форму ниже и мы свяжемся с вами!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="form-section">
+                        <form id="adoption-form">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Ваше полное имя *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Телефон *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="+7XXXXXXXXXX" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="pet-select" class="form-label">Выберите животное *</label>
+                                <select class="form-select" id="pet-select" name="pet" required>
+                                    <option value="">Выберите животное</option>
+                                    <option value="1">Барсик (Кот)</option>
+                                    <option value="2">Шарик (Собака)</option>
+                                    <option value="3">Муся (Кот)</option>
+                                    <option value="4">Рекс (Собака)</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Тип жилья *</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="housing" id="apartment" value="apartment" checked required>
+                                    <label class="form-check-label" for="apartment">Квартира</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="housing" id="house" value="house" required>
+                                    <label class="form-check-label" for="house">Частный дом</label>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Есть ли дети в семье? *</label>
+                                    <select class="form-select" name="children" required>
+                                        <option value="no">Нет</option>
+                                        <option value="yes">Да</option>
+                                        <option value="under7">Да, до 7 лет</option>
+                                        <option value="over7">Да, старше 7 лет</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Есть ли другие животные? *</label>
+                                    <select class="form-select" name="other_pets" required>
+                                        <option value="no">Нет</option>
+                                        <option value="cats">Кошки</option>
+                                        <option value="dogs">Собаки</option>
+                                        <option value="both">И кошки, и собаки</option>
+                                        <option value="other">Другие животные</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="experience" class="form-label">Опыт содержания животных</label>
+                                <textarea class="form-control" id="experience" name="experience" rows="3" placeholder="Расскажите о вашем опыте с животными..."></textarea>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="comments" class="form-label">Дополнительные комментарии</label>
+                                <textarea class="form-control" id="comments" name="comments" rows="3" placeholder="Любая дополнительная информация..."></textarea>
+                            </div>
+
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="agree" name="agree" required>
+                                <label class="form-check-label" for="agree">
+                                    Я согласен с условиями и обязуюсь обеспечить животному должный уход *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Отправить заявку</button>
+                        </form>
+                    </div>
+                    <div class="mt-5">
+                        <h4 class="fw-bold mb-3">Что происходит после подачи заявки?</h4>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><strong>Звонок от волонтера</strong> - в течение 24 часов</li>
+                                    <li class="mb-2"><strong>Собеседование</strong> - обсуждение условий содержания</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><strong>Знакомство с животным</strong> - в приюте</li>
+                                    <li class="mb-2"><strong>Одобрение заявки</strong> - и передача животного</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Приют "Добрый Дом"</h5>
+                    <p>Мы помогаем бездомным животным найти любящие семьи с 2021 года.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Контакты</h5>
+                    <p>+7 (999) 123-45-67<br>
+                       info@shelter.ru<br>
+                       г. Москва, ул. Добрая, 15</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Мы в соцсетях</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-2">VK</a>
+                        <a href="#" class="text-white me-2">Telegram</a>
+                        <a href="#" class="text-white">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
